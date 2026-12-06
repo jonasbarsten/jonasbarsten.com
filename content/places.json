@@ -35,6 +35,12 @@
     "ZW": "Zimbabwe"
   },
   "cities": {
+    "Hokksund": "NO",
+    "Hønefoss": "NO",
+    "Eidsvoll": "NO",
+    "Løvenstad": "NO",
+    "Råholt": "NO",
+    "Feiring": "NO",
     "Agder": "NO",
     "Alta": "NO",
     "Alvdal": "NO",
@@ -436,6 +442,14 @@
     "Vill Vill Vest"
   ],
   "venues": [
+    {"name":"Galleri F 15","city":"Moss"},
+    {"name":"Drammen videregående skole","city":"Drammen"},
+    {"name":"Eiker videregående skole","city":"Hokksund"},
+    {"name":"Ringerike videregående skole","city":"Hønefoss"},
+    {"name":"Vilberg ungdomsskole","city":"Eidsvoll"},
+    {"name":"Sandbekkhallen","city":"Løvenstad"},
+    {"name":"Råholt-hallen","city":"Råholt"},
+    {"name":"Feiring barne- og ungdomsskole","city":"Feiring"},
     {"name":"Bastard Bar","city":"Tromsø"},
     {"name":"405 Club","city":"Austin"},
     {"name":"A4 Studio","city":"Bratislava"},

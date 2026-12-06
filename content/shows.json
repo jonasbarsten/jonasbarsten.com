@@ -103,6 +103,7 @@
     {"date":"2015-06-19","country":"NO"}
   ],
   "sandra-kolstad": [
+    {"date":"2026-11-26","venue":"Galleri F 15","place":"Moss","note":"with Kyrre Bjørkås"},
     {"date":"2025-04-03","place":"Trondheim","note":"school tour"},
     {"date":"2019-05-11","place":"Bergen","note":"in-store"},
     {"date":"2017-10-21","place":"Kristiansand"},
@@ -1015,6 +1016,21 @@
     {"date":"2022-08-11","event":"Øyafestivalen","venue":"Øyafestivalen","place":"Oslo","review":{"label":"Musikknyheter","url":"https://www.musikknyheter.no/konserter/22259/%C3%98ya-2022:-L:U.N.A.html"}}
   ],
   "vegard": [
+    {"date":"2026-12-02","venue":"Drammen videregående skole","place":"Drammen","note":"school tour (1 of 2)"},
+    {"date":"2026-12-02","venue":"Drammen videregående skole","place":"Drammen","note":"school tour (2 of 2)"},
+    {"date":"2026-12-01","venue":"Eiker videregående skole","place":"Hokksund","note":"school tour"},
+    {"date":"2026-11-30","venue":"Ringerike videregående skole","place":"Hønefoss","note":"school tour"},
+    {"date":"2026-11-27","venue":"Vilberg ungdomsskole","place":"Eidsvoll","note":"school tour (1 of 2)"},
+    {"date":"2026-11-27","venue":"Vilberg ungdomsskole","place":"Eidsvoll","note":"school tour (2 of 2)"},
+    {"date":"2026-11-26","venue":"Vilberg ungdomsskole","place":"Eidsvoll","note":"school tour (1 of 2)"},
+    {"date":"2026-11-26","venue":"Vilberg ungdomsskole","place":"Eidsvoll","note":"school tour (2 of 2)"},
+    {"date":"2026-11-23","venue":"Sandbekkhallen","place":"Løvenstad","note":"school tour (1 of 2)"},
+    {"date":"2026-11-23","venue":"Sandbekkhallen","place":"Løvenstad","note":"school tour (2 of 2)"},
+    {"date":"2026-11-19","venue":"Råholt-hallen","place":"Råholt","note":"school tour (1 of 2)"},
+    {"date":"2026-11-19","venue":"Råholt-hallen","place":"Råholt","note":"school tour (2 of 2)"},
+    {"date":"2026-11-18","venue":"Råholt-hallen","place":"Råholt","note":"school tour (1 of 2)"},
+    {"date":"2026-11-18","venue":"Råholt-hallen","place":"Råholt","note":"school tour (2 of 2)"},
+    {"date":"2026-11-17","venue":"Feiring barne- og ungdomsskole","place":"Feiring","note":"school tour"},
     {"date":"2026-11-05","event":"Vill Vill Vest","venue":"Det Vestnorske Teateret","place":"Bergen"},
     {"date":"2026-06-21","event":"Rabalder","venue":"Charlottenlundparken","place":"Tromsø"},
     {"date":"2026-08-08","event":"Sápmi Pride","venue":"Papana Bar","place":"Inari"},

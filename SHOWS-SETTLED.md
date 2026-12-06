@@ -4,6 +4,8 @@ Jonas has already answered these. Do not ask about them again; check this list b
 
 ## Not played, or not a gig
 
+- VEGARD school tour, 2026: a stand-in played on 20 Nov (Råholt), 3 Dec (Ringerike Folkehøgskole, not the earlier Kongsberg listing), and 4 Dec (St. Hallvard). The 24–25 Nov concerts at Marikollen were cancelled. Do not list these as Jonas’s shows.
+
 - Sirkus Eliassen at Rockefeller: not played.
 - Pasha: never played with Pasha; musical director only.
 - Sandra Kolstad in Moss, 4 Jun 2026: did not happen (removed).
@@ -44,6 +46,9 @@ Jonas has already answered these. Do not ask about them again; check this list b
 - Atlanter at Die Tankstelle, Molde, 6 Nov 2026: Jonas explicitly requested adding this day's gig on 6 Nov 2026.
 
 - Atlanter at Bastard Bar, Tromsø, 14 Nov 2026: played (confirmed by Jonas).
+
+- VEGARD school tour, 17 Nov–2 Dec 2026: Jonas confirmed the tour apart from the exclusions above. Played Feiring 17 Nov (one show), Råholt 18–19 Nov (two each day), Løvenstad 23 Nov (two), Eidsvoll 26–27 Nov (two each day), Hønefoss 30 Nov (one), Hokksund 1 Dec (one), and Drammen 2 Dec (two): 15 shows across nine dates.
+- Sandra Kolstad with Kyrre Bjørkås at Galleri F 15, Moss, 26 Nov 2026: played (confirmed by Jonas); separate from the cancelled June date.
 
 ## Sources
 
