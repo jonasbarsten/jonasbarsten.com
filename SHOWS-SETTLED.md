@@ -4,6 +4,8 @@ Jonas has already answered these. Do not ask about them again; check this list b
 
 ## Not played, or not a gig
 
+- Sei Selina at Lille Ole Bull, Bergen, 7 Apr 2026: Jonas did not play (confirmed by Jonas; removed).
+
 - VEGARD school tour, 2026: a stand-in played on 20 Nov (Råholt), 3 Dec (Ringerike Folkehøgskole, not the earlier Kongsberg listing), and 4 Dec (St. Hallvard). The 24–25 Nov concerts at Marikollen were cancelled. Do not list these as Jonas’s shows.
 
 - Sirkus Eliassen at Rockefeller: not played.
